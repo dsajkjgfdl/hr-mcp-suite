@@ -1,0 +1,51 @@
+.env
+*.env
+!.env.example
+
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Virtual environments are rebuilt on the server.
+.venv/
+**/.venv/
+
+# Local logs and runtime output.
+logs/
+**/logs/
+*.log
+
+# GraphRAG generated data. Rebuild with DeerFlow hr-data-builder.
+data/byog_graphrag/output/
+data/byog_graphrag/cache/
+data/byog_graphrag/hr_agent/
+data/byog_graphrag/logs/
+
+# Sensitive HR source files stay outside git.
+source/*
+!source/README.md
+!source/.gitkeep
+*.xlsx
+*.xls
+*.csv
+
+# Archives and local scratch files.
+*.rar
+*.zip
+*.7z
+tmp/
+*.tmp
+
+# Editor / OS noise.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

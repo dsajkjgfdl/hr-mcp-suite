@@ -1,0 +1,12 @@
+.worktrees/
+*.egg-info/
+**/__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+logs/
+
+.claude/
+benchmark/
+docs/
+tests/
+xxx.txt

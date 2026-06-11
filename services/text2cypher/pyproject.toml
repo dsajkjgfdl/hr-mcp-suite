@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text2cypher"
+version = "0.1.0"
+description = "Local MCP-powered text2cypher service for Neo4j and Deer Flow."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "neo4j>=5.28.2",
+  "pydantic>=2.8,<3",
+  "llama-index>=0.10.53",
+  "llama-index-graph-stores-neo4j>=0.2.0",
+  "llama-index-llms-openai-like>=0.3.0",
+  "fastmcp>=2,<3",
+  "socksio>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<10",
+]
+
+[tool.setuptools.packages.find]
+include = ["text2cypher*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
